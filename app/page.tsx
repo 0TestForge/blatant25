@@ -1,0 +1,21 @@
+import { Header } from "@/components/header"
+import { HeroSection } from "@/components/heroSection"
+import { Footer } from "@/components/footer"
+import { FeaturedVenues } from "@/components/featuredVenues"
+import { Testimonials } from "@/components/testimonials"
+import { ChatWidget } from "@/components/chatWidget"
+import { HomeClient } from "@/components/homeClient"
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-background relative">
+      <HomeClient />
+      <Header />
+      <HeroSection />
+      <FeaturedVenues />
+      <Testimonials />
+      <ChatWidget />
+      <Footer />
+    </main>
+  )
+}
